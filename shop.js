@@ -66,7 +66,7 @@
         <li><b>Anfrage</b><span>Du fragst ${p.planbar ? 'das Gerät mit Stückzahl und Rahmenfarbe' : 'den Artikel mit Stückzahl'} an.</span></li>
         <li><b>Angebot</b><span>Wir nennen Preis, Fracht, Zoll und Lieferzeit und bestätigen Maße und Gewicht beim Hersteller.</span></li>
         <li><b>Import</b><span>Fertigung und Seefracht aus China, Verzollung in Deutschland.</span></li>
-        <li><b>Lieferung</b><span>Auf Wunsch mit Montage und Einweisung – siehe Service.</span></li></ol></div>
+        <li><b>Lieferung</b><span>Zustellung an den vereinbarten Lieferort. Aufbau durch den Kunden.</span></li></ol></div>
       <div class="pdmore"><h4>${p.planbar ? 'Weitere Importgeräte' : 'Weitere Importprodukte'}</h4><div class="pdmg">${more.map(x => `<a href="#produkt/${x.slug}"><img src="${x.thumb}" alt="${esc(x.alt)}" width="480" height="480" loading="lazy"><b>${esc(x.name)}</b><span>${esc(x.mass)}</span></a>`).join('')}</div></div>
     </div>`;
   }
@@ -102,8 +102,8 @@
   const goKat = () => { if (location.hash === '#katalog') route(); else location.hash = '#katalog' };
 
   /* ---------- Anfrage-Dialog ---------- */
-  const SEG = ['Fitnessstudio', 'Boutique- / Personal-Training-Studio', 'CrossFit- / HYROX-Box', 'Kampfsportschule', 'Hotel & Resort', 'Firmenfitness', 'Verein / Schule / Hochschule', 'Polizei, Feuerwehr, Bundeswehr', 'Physio & Reha', 'Wohnanlage / Home Gym', 'Sonstiges'];
-  const SERV = ['Beratung & Studiokonzept', '3D-Planung durch Experten', 'Finanzierung / Leasing', 'Lieferung', 'Bodenverlegung', 'Montage & Kalibrierung', 'Einweisung des Teams', 'Wartung & Service'];
+  const SEG = ['Boutique- / Personal-Training-Studio', 'Hotel & Resort', 'Kampfsportschule', 'HYROX-Box', 'Fitnessstudio (Einzelstudio bis Kette)', 'Sonstiges (Verein, Schule, Behörde, Physio & Reha)'];
+  const SERV = ['Beratung & Studiokonzept', '3D-Planung durch Experten', 'Lieferung', 'Qualitätsprüfung & Prüfbogen', 'After-Sales'];
   const TIME = ['So schnell wie möglich', 'In 1–3 Monaten', 'In 3–6 Monaten', 'In mehr als 6 Monaten', 'Noch offen'];
   const BUDGET = ['Unter 10.000 €', '10.000–25.000 €', '25.000–50.000 €', '50.000–100.000 €', '100.000–250.000 €', 'Über 250.000 €', 'Noch offen'];
   const opt = (arr, sel) => arr.map(v => `<option${v === sel ? ' selected' : ''}>${esc(v)}</option>`).join('');
