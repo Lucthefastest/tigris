@@ -26,6 +26,10 @@
 .kb em{font-style:normal;font-family:var(--mono);font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:var(--cream-d);opacity:.8;margin-top:4px;flex:1}
 .ka a.btn,.pdcta a.btn{text-decoration:none;color:var(--cream)}
 .ka{display:flex;gap:6px;margin-top:10px;flex-wrap:wrap}
+.kmore{background:var(--navy-d);display:flex;padding:16px;min-height:280px}
+.kmore div{flex:1;border:1px dashed var(--line2);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;padding:24px 18px;text-align:center}
+.kmore span{font-family:var(--mono);font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--blue)}
+.kmore p{margin:0;font-family:var(--serif);font-size:19px;line-height:1.3;color:var(--cream-d)}
 /* Produktseite */
 .pov{position:fixed;inset:0;z-index:140;background:rgba(4,10,24,.72);display:none;overflow:auto}
 .pov.on{display:block}
