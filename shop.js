@@ -33,7 +33,7 @@
       <dl class="km"><dt>Maße</dt><dd>${esc(p.mass)}</dd><dt>Gewicht</dt><dd>${esc(p.gewicht)}</dd></dl>
       <em>Import · Preis auf Anfrage${p.dimsSrc === 'richtwert' ? ' · Maße Richtwert' : ''}</em>
       <div class="ka"><a class="btn sm" href="#produkt/${p.slug}">Details</a><button class="btn sm solid" data-qadd="${p.id}">+ Anfrage</button></div></div></article>`).join('')
-      + `<article class="kmore"><div><span>Weitere Geräte</span><p>Weitere Maschinen können gesourced und geprüft werden.</p></div></article>`;
+      + `<article class="kmore"><div><span>Sortiment erweiterbar</span><p>Weitere Geräte auf Anfrage.</p><small>Wir beschaffen und prüfen zusätzliche Geräte direkt beim Hersteller, abgestimmt auf dein Studio.</small></div></article>`;
     $$('[data-qadd]', el).forEach(b => b.onclick = () => askFor(KBY[b.dataset.qadd]));
   }
 
